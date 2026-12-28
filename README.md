@@ -1,5 +1,5 @@
 # CL
-<img width="1152" height="864" alt="Gemini_Generated_Image_3bba8ae5228096ee" src="https://github.com/user-attachments/assets/53c79051-689d-4471-a2be-e5365ea2b7b7" />
+<img width="1344" height="756" alt="bg" src="https://github.com/user-attachments/assets/7f7b8d47-48bc-4393-98c0-6cbf0f6cadf1" />
 
 Standalone Craigslist search and listing application.
 
